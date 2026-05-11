@@ -1,0 +1,29 @@
+{
+  "version": "0.0.1-test",
+  "description": "Markdown presentation editor powered by Marp",
+  "homepage": "https://github.com/AleksanderObuchowski/MarpEditor",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/AleksanderObuchowski/MarpEditor/releases/download/v0.0.1-test/MarpEditor_0.0.0_x64_en-US.msi",
+      "hash": "sha256:53a2634f711973a5806d88bf8d600ba9c343f9b99efb359022984d768612e52a"
+    }
+  },
+  "bin": "MarpEditor.exe",
+  "shortcuts": [
+    [
+      "MarpEditor.exe",
+      "MarpEditor"
+    ]
+  ],
+  "checkver": {
+    "github": "https://github.com/AleksanderObuchowski/MarpEditor"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/AleksanderObuchowski/MarpEditor/releases/download/v$version/MarpEditor_$version_x64_en-US.msi"
+      }
+    }
+  }
+}
